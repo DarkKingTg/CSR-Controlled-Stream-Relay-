@@ -1,0 +1,15 @@
+{
+  "mode": "LAN",
+  "esp32_ip": "192.168.1.100",
+  "esp32_port": 5000,
+  "send_hz": 250,
+  "aes_key_hex": "9f3a7c1d8e42b6f0a5c9d37e1b84f2ad",
+  "mouse_enabled": true,
+  "debug_log": true,
+  "log_every_n_packets": 250,
+  "keepalive_interval_sec": 15,
+  "handshake_timeout_sec": {
+    "LAN": 2,
+    "INTERNET": 5
+  }
+}
